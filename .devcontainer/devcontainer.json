@@ -1,10 +1,12 @@
 {
   "name": "AI Engineering Sandbox",
   "image": "mcr.microsoft.com/devcontainers/universal:2-linux",
+  "remoteUser": "vscode",
+  "containerUser": "vscode",
   "features": {
     "ghcr.io/devcontainers/features/docker-in-docker:2": {}
   },
-  "postCreateCommand": "curl -LsSf https://astral.sh/uv/install.sh | sh && uv venv && source .venv/bin/activate && uv pip install numpy torch",
+  "postCreateCommand": "curl -LsSf https://astral.sh/uv/install.sh | sh && $HOME/.local/bin/uv venv && . .venv/bin/activate && $HOME/.local/bin/uv pip install numpy torch",
   "customizations": {
     "vscode": {
       "extensions": [
