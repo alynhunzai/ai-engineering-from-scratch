@@ -1,19 +1,26 @@
 {
-  "name": "AI Engineering Sandbox",
-  "image": "mcr.microsoft.com/devcontainers/universal:2-linux",
+  "name": "AI Engineering Sandbox (Lightweight)",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
   "remoteUser": "vscode",
-  "containerUser": "vscode",
   "features": {
-    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+    "ghcr.io/devcontainers/features/docker-outside-of-docker:1": {
+      "moby": false,
+      "installDockerBuildx": false
+    },
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "22",
+      "pnpmVersion": "latest"
+    },
+    "ghcr.io/devcontainers/features/rust:1": {
+      "profile": "minimal"
+    }
   },
-  "postCreateCommand": "curl -LsSf https://astral.sh/uv/install.sh | sh && $HOME/.local/bin/uv venv && . .venv/bin/activate && $HOME/.local/bin/uv pip install numpy torch",
+  "postCreateCommand": "curl -LsSf https://astral.sh/uv/install.sh | sh && export PATH=\"$HOME/.local/bin:$PATH\" && uv venv && . .venv/bin/activate && uv pip install --no-cache-dir numpy torch",
   "customizations": {
     "vscode": {
       "extensions": [
         "ms-python.python",
-        "ms-toolsai.jupyter",
-        "tamasfe.even-better-toml",
-        "rust-lang.rust-analyzer"
+        "ms-toolsai.jupyter"
       ]
     }
   }
