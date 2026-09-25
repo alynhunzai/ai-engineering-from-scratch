@@ -1,0 +1,34 @@
+
+=== AI Engineering from Scratch: Environment Check ===
+
+Route: Beginner course (`--route beginner`)
+
+  [PASS] Python 3.11+ (required now)
+         Python 3.12.14 at /workspaces/ai-engineering-from-scratch/.venv/bin/python3
+  [PASS] Git (required now)
+         git version 2.55.0 at /usr/local/bin/git
+
+Optional or needed later:
+  [PASS] Node.js 20+ (optional or needed later)
+         v22.23.3 at /home/vscode/.local/state/fnm_multishells/115537_1790345805409/bin/node
+  [PASS] npx (optional or needed later)
+         10.9.9 at /home/vscode/.local/state/fnm_multishells/115537_1790345805409/bin/npx
+  [PASS] NumPy (optional or needed later)
+         importable by /workspaces/ai-engineering-from-scratch/.venv/bin/python3
+  [PASS] Matplotlib (optional or needed later)
+         importable by /workspaces/ai-engineering-from-scratch/.venv/bin/python3
+  [PASS] Jupyter (optional or needed later)
+         importable by /workspaces/ai-engineering-from-scratch/.venv/bin/python3
+  [PASS] PyTorch (optional or needed later)
+         importable by /workspaces/ai-engineering-from-scratch/.venv/bin/python3
+  [PASS] Accelerator backend (optional or needed later)
+         CPU only; a GPU is optional for the starting lessons
+  [PASS] Rust cargo (optional or needed later)
+         cargo 1.98.1 (797e8a9bc 2026-08-05) at /usr/local/cargo/bin/cargo
+  [PASS] Julia (optional or needed later)
+         julia version 1.13.0 at /home/vscode/.juliaup/bin/julia
+
+Result: 2/2 required checks passed
+Ready to start Beginner course.
+Next: python3 phases/01-math-foundations/01-linear-algebra-intuition/code/vectors.py
+
